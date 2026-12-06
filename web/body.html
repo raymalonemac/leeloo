@@ -1,0 +1,61 @@
+<div id="hud">
+  <div class="zf" id="zf" title="Panel zoom 50–200% (double-click = 100%)"><div class="zl"></div><div class="zm"></div><div class="zt"></div></div>
+  <span id="zv">100%</span>
+  <button id="fitBtn" class="rbtn" title="Fit panel to window"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+  <button id="hideBtn" class="rbtn" title="Hide / show side panel"></button>
+</div>
+<div class="wrap">
+  <div class="rack">
+    <div id="panel">
+      <div class="title">Leeloo</div>
+      <div class="sub">modal voice</div>
+      <div class="credit">Panel design &amp; DSP: Elements by Émilie Gillet · art CC BY-SA 3.0 · code MIT</div>
+    </div>
+  </div>
+
+  <div class="side">
+    <div class="info" id="info"></div>
+    <div class="actions">
+      <button id="play" class="pill" title="Hold to play (Space)">PLAY</button>
+      <button id="mic" class="pill cyan" title="Excite the resonator with your microphone">MIC IN</button>
+      <select id="midiIn" title="MIDI input"></select>
+    </div>
+    <div id="status">Tap anywhere or press a key to start the sound.</div>
+
+    <div class="card teal">
+      <div class="ttl">PLAY</div>
+      <div class="kbwrap"><div class="kb" id="kb"></div></div>
+      <div class="foot" style="margin-top:14px">
+        <span class="octs"><button id="octDn" class="mini">−</button> OCTAVE <b id="octV">0</b> <button id="octUp" class="mini">+</button></span>
+        <span>KEYS <b>A–K</b> · <b>Z/X</b> OCT · <b>SPACE</b> PLAY</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="ttl">MONITOR</div>
+      <div class="boxes">
+        <div class="box"><div class="bt">READOUT</div>
+          <div class="pad readout"><div id="rl">NOTE</div><div id="rv">—</div></div>
+          <div class="foot"><span id="rs"></span><span id="rs2"></span></div></div>
+        <div class="box ind"><div class="bt">SCOPE</div>
+          <div class="pad"><canvas id="scope"></canvas></div>
+          <div class="foot"><span>EXCITER <b id="exL">0</b></span><span>RESONATOR <b id="reL">0</b></span></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="ttl">VOICE</div>
+      <div class="lbl" style="margin-bottom:10px">Resonator</div>
+      <div class="chips" id="models"></div>
+      <div class="lbl" style="margin:16px 0 10px">Hidden ominous voice</div>
+      <div class="chips" id="easter"></div>
+      <div class="lbl" style="margin:16px 0 10px">Microphone excites</div>
+      <div class="chips" id="route"></div>
+    </div>
+
+    <div class="card teal">
+      <div class="ttl">MIX &amp; MOTION</div>
+      <div id="sideKnobs"></div>
+    </div>
+  </div>
+</div>

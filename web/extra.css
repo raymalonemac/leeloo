@@ -1,0 +1,21 @@
+/* ---------- Leeloo panel sizing (1600 x 1192) ---------- */
+.rack{width:calc(min(100vw - 32px,(100vh - 32px) * 1.3423) * var(--z,1))}
+#panel{aspect-ratio:1600/1192}
+.title{left:7%;right:auto;top:1.2%;text-align:left;font-size:4.6cqw}
+.sub{left:auto;right:8%;top:2.6%;font-size:1.9cqw}
+.credit{top:95.6%;font-size:1.05cqw}
+.mk.trim .slots{display:none}
+.mk.trim .sk{background:radial-gradient(circle at 50% 50%,#1d1e20 0 62%,#2a2b2e 78%,#0c0c0d 100%)}
+.mk.trim .cap{inset:12%;background:radial-gradient(circle at 40% 30%,#45484e 0%,#202226 55%,#0f1012 100%);
+  box-shadow:0 .15cqw .3cqw rgba(0,0,0,.55),inset 0 .08cqw .08cqw rgba(255,255,255,.18)}
+.mk.trim .ptr{width:9%;height:40%;top:7%;background:#f3f5f7;box-shadow:none}
+.mk.trim:hover .ptr,.mk.trim.grab .ptr{background:#bff5e6}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.mini{padding:5px 11px;letter-spacing:0;font-size:13px;line-height:1}
+.octs{display:inline-flex;align-items:center;gap:8px}
+#scope{width:100%;height:132px;display:block}
+.kbwrap{position:relative}
+.kb{position:relative;height:124px;display:flex;gap:3px;touch-action:none;-webkit-user-select:none;user-select:none}
+.wk{flex:1;position:relative;cursor:pointer}
+.wk span{position:absolute;bottom:7px;left:0;right:0;text-align:center;font:600 9px var(--mono);letter-spacing:.05em}
+.bk{position:absolute;top:0;width:6.2%;height:60%;z-index:2;cursor:pointer;border-radius:0 0 7px 7px}
